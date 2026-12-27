@@ -1,0 +1,370 @@
+{
+  "files": [
+    {
+      "path": "data/samples/sub-01_slice_151.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-01_slice_151.png",
+      "bytes": 37505,
+      "sha256": "9dd3fe4f5264a13e70e25fc72aba2cd8fea31b3175ae279987dc98c73188d587"
+    },
+    {
+      "path": "data/samples/sub-01_slice_161.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-01_slice_161.png",
+      "bytes": 38132,
+      "sha256": "a13511dce81296f23568a42d13092cc56dace3493cb97853cebfb5ba1050aa1d"
+    },
+    {
+      "path": "data/samples/sub-01_slice_171.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-01_slice_171.png",
+      "bytes": 39172,
+      "sha256": "7f69c36c1473393cd5c6a36a247e50897575a1be4a935084276784698d6825f0"
+    },
+    {
+      "path": "data/samples/sub-01_slice_181.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-01_slice_181.png",
+      "bytes": 38812,
+      "sha256": "af6df226c2020b6e3a6699384c68d477405a4832186339f2ef400c507afbfa60"
+    },
+    {
+      "path": "data/samples/sub-01_slice_191.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-01_slice_191.png",
+      "bytes": 37547,
+      "sha256": "3a82f0f01082223bc04c59ccd161cc717bce2a7a12d064d4d8b5b97d277a0cb6"
+    },
+    {
+      "path": "data/samples/sub-05_slice_151.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-05_slice_151.png",
+      "bytes": 38683,
+      "sha256": "195766d07953346f78651a955e9befcfa090c95dfc2e714a8b64a0f8919328f9"
+    },
+    {
+      "path": "data/samples/sub-05_slice_161.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-05_slice_161.png",
+      "bytes": 40552,
+      "sha256": "8dee29ca8702520640ceec692698c6725e9eef2b30bbef80718ab7756b092bf5"
+    },
+    {
+      "path": "data/samples/sub-05_slice_171.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-05_slice_171.png",
+      "bytes": 41793,
+      "sha256": "730bb6639e5a539d5cda6c5f498b2cc1de39e889615a3eccf9c2cdba57a91c18"
+    },
+    {
+      "path": "data/samples/sub-05_slice_181.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-05_slice_181.png",
+      "bytes": 38459,
+      "sha256": "84e5fc3707af42549779097344ec0b3d61c0ed058dc406929eda3c28420ae3f0"
+    },
+    {
+      "path": "data/samples/sub-05_slice_191.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-05_slice_191.png",
+      "bytes": 37009,
+      "sha256": "1836f31f05a754cfd12e33cbee91294aa70764cc7d0656dddcf1538cc5914adf"
+    },
+    {
+      "path": "data/samples/sub-11_slice_151.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-11_slice_151.png",
+      "bytes": 37771,
+      "sha256": "581de3b0e47057924f89b69bb793635c705b69fbf27d7bc1413b1088b4c52a62"
+    },
+    {
+      "path": "data/samples/sub-11_slice_161.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-11_slice_161.png",
+      "bytes": 38377,
+      "sha256": "e4d1c8bce1e8bb3a502420cec14b1bebee7ad44bca2f5be4998ccdb122f5b2c3"
+    },
+    {
+      "path": "data/samples/sub-11_slice_171.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-11_slice_171.png",
+      "bytes": 38954,
+      "sha256": "d43a3a9a7e8d4dbfc350b4c1afb0b6561a23be9c9547196bcdf3d2441acf7aa6"
+    },
+    {
+      "path": "data/samples/sub-11_slice_181.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-11_slice_181.png",
+      "bytes": 39137,
+      "sha256": "a3054f67771ee628356f50feec24b3a03f94f00f8b85e369ea704cfb52244c22"
+    },
+    {
+      "path": "data/samples/sub-11_slice_191.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-11_slice_191.png",
+      "bytes": 38508,
+      "sha256": "7f464de75a41dd5d2a18e188edd5c094c101cd39d9fa5ccb0c2de72b4dad9f37"
+    },
+    {
+      "path": "data/samples/sub-17_slice_151.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-17_slice_151.png",
+      "bytes": 49371,
+      "sha256": "5589a99aac8b655bba423506821a609a92073737ffd31ffc256b71453ba16b53"
+    },
+    {
+      "path": "data/samples/sub-17_slice_161.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-17_slice_161.png",
+      "bytes": 48564,
+      "sha256": "9d85584243f615ae5634ac2cd131182d865c24121762365d35e146709692b053"
+    },
+    {
+      "path": "data/samples/sub-17_slice_171.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-17_slice_171.png",
+      "bytes": 46397,
+      "sha256": "611713bb47be5ea44591481441d3a0a09b0d086594306e259294fd993526c24b"
+    },
+    {
+      "path": "data/samples/sub-17_slice_181.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-17_slice_181.png",
+      "bytes": 43687,
+      "sha256": "8f6d88cf84286b199c9944852db0c9eb351ab5a263c0a2ec48abb9de69c98de5"
+    },
+    {
+      "path": "data/samples/sub-17_slice_191.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-17_slice_191.png",
+      "bytes": 40478,
+      "sha256": "94275ef17c2a89158eea9f6f36472a9e4ad5f8eea160fe9aed5f915019f3c116"
+    },
+    {
+      "path": "data/samples/sub-23_slice_151.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-23_slice_151.png",
+      "bytes": 48857,
+      "sha256": "33a95b200f10a1b19e5d65132793b4bad695b874659c62a7022a4eadd96d3188"
+    },
+    {
+      "path": "data/samples/sub-23_slice_161.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-23_slice_161.png",
+      "bytes": 50001,
+      "sha256": "99628d63b9d259c9f1dd9e654b6db0acb6f0dbe47ff1af7062ee69511f34ff47"
+    },
+    {
+      "path": "data/samples/sub-23_slice_171.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-23_slice_171.png",
+      "bytes": 48437,
+      "sha256": "a3b916e59286db18996a8be1b8c14af225d8f9074805d41d2c7fcf5f1f7c982b"
+    },
+    {
+      "path": "data/samples/sub-23_slice_181.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-23_slice_181.png",
+      "bytes": 45405,
+      "sha256": "6b27cc81e377c3acdeeca6d11c9e7437a9f68f8236c7625571832dd30b13429d"
+    },
+    {
+      "path": "data/samples/sub-23_slice_191.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-23_slice_191.png",
+      "bytes": 43855,
+      "sha256": "3c958a520b114305cab141d702fe89712cf42fb3fdea83127a70eeb0fb46d5ed"
+    },
+    {
+      "path": "data/samples/sub-29_slice_151.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-29_slice_151.png",
+      "bytes": 36128,
+      "sha256": "355d0010884127ea1393c5f9713a947ac931cb71d810bd0fc73c9503cfa8f08a"
+    },
+    {
+      "path": "data/samples/sub-29_slice_161.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-29_slice_161.png",
+      "bytes": 39218,
+      "sha256": "aa0a7e7f297dbaf0fcc7d0825152f9e644d04122cb91b05cb2f27e8b19e31251"
+    },
+    {
+      "path": "data/samples/sub-29_slice_171.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-29_slice_171.png",
+      "bytes": 37723,
+      "sha256": "50f6314a60c61dabd67165a5a190ab58e925ed8c7288e60da332eeac987e89d6"
+    },
+    {
+      "path": "data/samples/sub-29_slice_181.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-29_slice_181.png",
+      "bytes": 36150,
+      "sha256": "f558c02c4966f5227887d27d3c21d5996592ead33736df29e877ccb0bd2410bd"
+    },
+    {
+      "path": "data/samples/sub-29_slice_191.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-29_slice_191.png",
+      "bytes": 36992,
+      "sha256": "6f7b4f3a77b7eae65366118f61043e1978c6a9d4e9dfafef67d74de92b71537b"
+    },
+    {
+      "path": "data/samples/sub-35_slice_151.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-35_slice_151.png",
+      "bytes": 49679,
+      "sha256": "c9559b6514dd433587160c46a52d012b2f183999d36b7d7ca24d6986bd17f52f"
+    },
+    {
+      "path": "data/samples/sub-35_slice_161.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-35_slice_161.png",
+      "bytes": 51211,
+      "sha256": "555def756e6e755ab596c2cfe5238b97fe3ba8285a89d7aaa7f4b246697273bd"
+    },
+    {
+      "path": "data/samples/sub-35_slice_171.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-35_slice_171.png",
+      "bytes": 49845,
+      "sha256": "61616f77209e984555c5ec68271c78910800ad30565b00eca29750d812aa86d5"
+    },
+    {
+      "path": "data/samples/sub-35_slice_181.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-35_slice_181.png",
+      "bytes": 47589,
+      "sha256": "e6925d6386ca8070240b77a2ab60e0401a8b81f903f39cff8dc1303710d1b54b"
+    },
+    {
+      "path": "data/samples/sub-35_slice_191.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-35_slice_191.png",
+      "bytes": 44372,
+      "sha256": "b05f6b84dfa9d709fc124673d8819123f88b1321f52fe949157358bf60710766"
+    },
+    {
+      "path": "data/samples/sub-41_slice_151.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-41_slice_151.png",
+      "bytes": 36733,
+      "sha256": "cedec41dc039dc6524688f42c86c1c1717bc3d02c83050b7581e7ec323709082"
+    },
+    {
+      "path": "data/samples/sub-41_slice_161.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-41_slice_161.png",
+      "bytes": 37595,
+      "sha256": "52c694ab418f2b0dafd7177aa9c4aed2fdeb7b691b5bd398bc5e0b02b4181be6"
+    },
+    {
+      "path": "data/samples/sub-41_slice_171.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-41_slice_171.png",
+      "bytes": 38086,
+      "sha256": "ccb1d80a5e3a403441c505d6b49d8f4a76c355414292e7b823b60a665b989b29"
+    },
+    {
+      "path": "data/samples/sub-41_slice_181.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-41_slice_181.png",
+      "bytes": 37837,
+      "sha256": "14fd16e3aa0cd3cb650556253e15361a73977f61d249f2b41af39bd834a153a8"
+    },
+    {
+      "path": "data/samples/sub-41_slice_191.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-41_slice_191.png",
+      "bytes": 37783,
+      "sha256": "ff764fd1d6f967d52da8ad16214005e811bca17f2f62d057971d7c067d3e0b3d"
+    },
+    {
+      "path": "data/samples/sub-47_slice_151.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-47_slice_151.png",
+      "bytes": 43614,
+      "sha256": "4e993687da913abea38c9eaa700cec374706c8f8b9bb6c849ba873a01feff0eb"
+    },
+    {
+      "path": "data/samples/sub-47_slice_161.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-47_slice_161.png",
+      "bytes": 43469,
+      "sha256": "560c9a79844d9433a7d34be10858fb135ef2113d7180e2221f9b6813eb85c134"
+    },
+    {
+      "path": "data/samples/sub-47_slice_171.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-47_slice_171.png",
+      "bytes": 44219,
+      "sha256": "931a0466b91a6330a2c27ac8f4c4aac770997b3d286c4b5360dd2c9ffe62f7fa"
+    },
+    {
+      "path": "data/samples/sub-47_slice_181.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-47_slice_181.png",
+      "bytes": 42179,
+      "sha256": "f22ee80269acf1efcac1c7037f5c2bb3cf9a8b0c79f421cb8c2a79123f7f1946"
+    },
+    {
+      "path": "data/samples/sub-47_slice_191.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-47_slice_191.png",
+      "bytes": 41186,
+      "sha256": "95f2dc7b270fbb54fc8a5715774ad21b1cc20e44c157dcb3728e85535c393dcb"
+    },
+    {
+      "path": "data/samples/sub-53_slice_151.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-53_slice_151.png",
+      "bytes": 34836,
+      "sha256": "addc9bdd79da2922cff8f04121d95b79a0e0293d1c4c93af7c29c179ea1fe755"
+    },
+    {
+      "path": "data/samples/sub-53_slice_161.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-53_slice_161.png",
+      "bytes": 35500,
+      "sha256": "812871f8679242b4933608ae0d275565571d90c03cdc9db7f9918a206ba34d7f"
+    },
+    {
+      "path": "data/samples/sub-53_slice_171.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-53_slice_171.png",
+      "bytes": 37423,
+      "sha256": "20d6091e6c75f95552740e348b796073d482c6472ddf797cf8ecf20191d8d197"
+    },
+    {
+      "path": "data/samples/sub-53_slice_181.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-53_slice_181.png",
+      "bytes": 36366,
+      "sha256": "92eb486b2ef85305b2883620266bda04dda2dd997ab2cd89e77b58a312b76c2d"
+    },
+    {
+      "path": "data/samples/sub-53_slice_191.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-53_slice_191.png",
+      "bytes": 35970,
+      "sha256": "0589375dbb116c0f7a0e127ae73ff985efeccbc1a9b64c53e1e51472b5dd6cac"
+    },
+    {
+      "path": "data/samples/sub-59_slice_151.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-59_slice_151.png",
+      "bytes": 40171,
+      "sha256": "3a163660dcae8ad7a09cf5cb7ce684bf0cf2945c95b2e66f936162abd80e3dd5"
+    },
+    {
+      "path": "data/samples/sub-59_slice_161.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-59_slice_161.png",
+      "bytes": 41335,
+      "sha256": "b953448233d1c8901ba02921276388d77840508c452d4d8b7b3d5d8d8b00450e"
+    },
+    {
+      "path": "data/samples/sub-59_slice_171.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-59_slice_171.png",
+      "bytes": 43474,
+      "sha256": "6177ddacdbe9bbb4d0c41314280fa0ee7baa881537fdd4f494e986fcec54b49c"
+    },
+    {
+      "path": "data/samples/sub-59_slice_181.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-59_slice_181.png",
+      "bytes": 42000,
+      "sha256": "6c9659cf7d7b40fff38ed87f7dd2f5eee7764aff15051ef56851edb03ea0bb76"
+    },
+    {
+      "path": "data/samples/sub-59_slice_191.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-59_slice_191.png",
+      "bytes": 40234,
+      "sha256": "539a207cdc0067cf53676df82654b6ce325e17f0a2b594971634a1fbb59f0e14"
+    },
+    {
+      "path": "data/samples/sub-71_slice_151.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-71_slice_151.png",
+      "bytes": 45714,
+      "sha256": "dfbd9a9b195008319eb7a9fb1e023e3e8d0ad96e6c09f0796672b79d3a2f5451"
+    },
+    {
+      "path": "data/samples/sub-71_slice_161.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-71_slice_161.png",
+      "bytes": 45607,
+      "sha256": "402f34e1e7bb2880232f767ddfb6e368461a777aa8aadfbe61dee5964aee4230"
+    },
+    {
+      "path": "data/samples/sub-71_slice_171.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-71_slice_171.png",
+      "bytes": 45936,
+      "sha256": "ff52cd460608d395f0c68904d9411573c7808560f2f48018de57140083363bb6"
+    },
+    {
+      "path": "data/samples/sub-71_slice_181.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-71_slice_181.png",
+      "bytes": 46982,
+      "sha256": "349cd400d32c7fca6d77334fca60552e7a665fd695b19c3194f66148807381c1"
+    },
+    {
+      "path": "data/samples/sub-71_slice_191.png",
+      "source": "https://huggingface.co/datasets/g4m3r/T1w_MRI_Brain_Slices/resolve/main/images.zip#images/sub-71_slice_191.png",
+      "bytes": 44000,
+      "sha256": "d8012e3c5dfaf0fb1b2a5b31c18eab7d4684ca43ce3f0afc4312e26678486068"
+    },
+    {
+      "path": "data/dandy_walker/dandy_walker_t2_sagittal.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Dandy-Walker-Variante_-_MRT_T2_sagittal.jpg",
+      "bytes": 142673,
+      "sha256": "90adebeb9026ed51927c93d6f1726f4352946e48a1a3e1300824fb35d60cc118"
+    }
+  ]
+}
