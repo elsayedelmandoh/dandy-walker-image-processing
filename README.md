@@ -78,13 +78,17 @@ What the measurements say, with the numbers they came from:
 
 *Figure 2. PSNR against the clean slice. `none` is the degraded image before any processing, so the gap to its right is what each method bought.*
 
+![SSIM of every method against the clean slice, per degradation](docs/images/fig-04-ssim.png)
+
+*Figure 3. SSIM against the clean slice. It moves with PSNR here, which is why both are reported rather than one.*
+
 ![Entropy and sharpness of every method](docs/images/fig-05-reference-free.png)
 
-*Figure 3. Entropy and sharpness, which need no clean reference. This is where the contrast methods show their gain.*
+*Figure 4. Entropy and sharpness, which need no clean reference. This is where the contrast methods show their gain.*
 
 ![Five settings applied to the noisy slice](docs/images/fig-02-methods.png)
 
-*Figure 4. The noisy slice, then four ways of cleaning it. CLAHE amplifies the grain that the median filter removed.*
+*Figure 5. The noisy slice, then four ways of cleaning it. CLAHE amplifies the grain that the median filter removed.*
 
 ### The Dandy-Walker case image
 
@@ -100,11 +104,11 @@ The three intensity bands cover 50.6%, 33.5% and 15.8% of the frame, split at 0.
 
 ![The Dandy-Walker case image, enhanced and segmented](docs/images/fig-06-dandy-walker.png)
 
-*Figure 5. The case image, two enhancements, the Otsu mask outline, the three intensity bands, and gray-level slicing between 0.45 and 0.90.*
+*Figure 6. The case image, two enhancements, the Otsu mask outline, the three intensity bands, and gray-level slicing between 0.45 and 0.90.*
 
 ![Segmentation and edges on a sample slice](docs/images/fig-07-segmentation.png)
 
-*Figure 6. Three intensity bands and the Sobel gradient magnitude on a clean sample slice.*
+*Figure 7. Three intensity bands and the Sobel gradient magnitude on a clean sample slice.*
 
 ## Repository layout
 
