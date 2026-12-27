@@ -1,0 +1,38 @@
+{
+  "image": "data/dandy_walker/dandy_walker_t2_sagittal.jpg",
+  "shape": [
+    512,
+    493
+  ],
+  "thresholds": [
+    0.341,
+    0.6992
+  ],
+  "band_fractions": [
+    0.506,
+    0.3354,
+    0.1585
+  ],
+  "measurements": {
+    "original": {
+      "entropy_bits": 7.1495,
+      "sharpness": 0.001848,
+      "rms_contrast": 0.2708
+    },
+    "clahe": {
+      "entropy_bits": 7.6901,
+      "sharpness": 0.005978,
+      "rms_contrast": 0.3062
+    },
+    "pipeline": {
+      "entropy_bits": 7.5689,
+      "sharpness": 0.017896,
+      "rms_contrast": 0.3296
+    },
+    "gamma-0.7": {
+      "entropy_bits": 7.0048,
+      "sharpness": 0.001553,
+      "rms_contrast": 0.2419
+    }
+  }
+}
